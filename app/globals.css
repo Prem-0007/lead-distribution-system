@@ -1,0 +1,316 @@
+/* app/globals.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f1f5f9;
+  color:#111827;
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+  height:75px;
+  background:#0f172a;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 50px;
+
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.navbar h1{
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  font-size:17px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero{
+  min-height:calc(100vh - 75px);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:40px;
+}
+
+/* COMMON CARD */
+
+.card{
+  background:white;
+
+  padding:40px;
+
+  border-radius:18px;
+
+  box-shadow:0 8px 25px rgba(0,0,0,0.1);
+
+  text-align:center;
+}
+
+.card h2{
+  font-size:34px;
+  margin-bottom:18px;
+  color:#0f172a;
+}
+
+.card p{
+  font-size:17px;
+  line-height:1.7;
+  color:#475569;
+  margin-bottom:25px;
+}
+
+/* HOME PAGE CARD */
+
+.hero .card{
+  width:500px;
+}
+
+/* BUTTON */
+
+button{
+  padding:14px 28px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#2563eb;
+  color:white;
+
+  font-size:16px;
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+button:hover{
+  background:#1d4ed8;
+  transform:translateY(-2px);
+}
+
+/* REQUEST SERVICE PAGE */
+
+.max-w-xl{
+  width:100%;
+  max-width:600px;
+
+  margin:50px auto;
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:18px;
+
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.max-w-xl h1{
+  text-align:center;
+  margin-bottom:30px;
+  color:#0f172a;
+}
+
+/* FORM */
+
+.space-y-4{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.space-y-4 input,
+.space-y-4 textarea,
+.space-y-4 select{
+  width:100%;
+
+  padding:14px;
+
+  border:1px solid #cbd5e1;
+
+  border-radius:10px;
+
+  font-size:16px;
+
+  outline:none;
+
+  transition:0.3s;
+}
+
+.space-y-4 input:focus,
+.space-y-4 textarea:focus,
+.space-y-4 select:focus{
+  border-color:#2563eb;
+  box-shadow:0 0 8px rgba(37,99,235,0.3);
+}
+
+.space-y-4 textarea{
+  resize:none;
+  min-height:120px;
+}
+
+/* DASHBOARD */
+
+.p-8{
+  padding:50px;
+}
+
+.text-3xl{
+  font-size:36px;
+}
+
+.font-bold{
+  font-weight:bold;
+}
+
+.mb-6{
+  margin-bottom:30px;
+}
+
+/* DASHBOARD PROVIDER CARD */
+
+.border{
+  background:white;
+
+  border:none;
+
+  padding:25px;
+
+  border-radius:16px;
+
+  margin-bottom:25px;
+
+  box-shadow:0 5px 18px rgba(0,0,0,0.08);
+}
+
+.border h2{
+  color:#2563eb;
+  margin-bottom:12px;
+}
+
+.border p{
+  margin:10px 0;
+  color:#475569;
+}
+
+.ml-6{
+  margin-left:20px;
+}
+
+.list-disc{
+  list-style:disc;
+}
+
+.mt-2{
+  margin-top:10px;
+}
+
+.border li{
+  margin-bottom:6px;
+}
+
+/* TEST TOOLS PAGE */
+
+.page-wrapper{
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:40px;
+}
+
+.container{
+  width:100%;
+  max-width:800px;
+}
+
+.wide-card{
+  width:100%;
+}
+
+.button-group{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    height:auto;
+
+    padding:20px;
+
+    gap:18px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+  }
+
+  .hero{
+    padding:20px;
+  }
+
+  .hero .card{
+    width:100%;
+  }
+
+  .max-w-xl{
+    margin:30px 20px;
+    padding:25px;
+  }
+
+  .p-8{
+    padding:20px;
+  }
+
+  .text-3xl{
+    font-size:28px;
+  }
+
+  .card{
+    padding:25px;
+  }
+}
